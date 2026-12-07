@@ -162,7 +162,7 @@ graph TD
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Najeer-k11/Messages-FlutterApp.git
+   git clone https://github.com/softpixel-in/Messages-FlutterApp.git
    cd Messages-FlutterApp
    ```
 
